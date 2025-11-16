@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las Raíces de la Sociedad Medieval</title>
+    <!-- Inclusión de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración de Tailwind para usar la fuente Inter -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilo para el scroll suave */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Clase para un subrayado decorativo */
+        .title-underline {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 8px;
+        }
+        .title-underline::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40%;
+            height: 4px;
+            background-color: #3b82f6; /* azul-500 */
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans text-gray-800">
+
+    <!-- Encabezado -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center">
+            <h1 class="text-2xl font-bold text-gray-900">Sociedad Medieval (500-1500)</h1>
+            <!-- Menú de navegación -->
+            <div class="flex flex-wrap justify-center md:justify-end space-x-4 mt-4 md:mt-0 text-sm md:text-base">
+                <a href="#introduccion" class="text-blue-600 hover:text-blue-800 font-medium">Introducción</a>
+                <a href="#ocaso" class="text-blue-600 hover:text-blue-800 font-medium">Ocaso de Roma</a>
+                <a href="#iglesia" class="text-blue-600 hover:text-blue-800 font-medium">Iglesia y Reinos</a>
+                <a href="#carlomagno" class="text-blue-600 hover:text-blue-800 font-medium">Carlomagno</a>
+                <a href="#feudalismo" class="text-blue-600 hover:text-blue-800 font-medium">Feudalismo</a>
+                <a href="#senorio" class="text-blue-600 hover:text-blue-800 font-medium">El Señorío</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Sección 1: Introducción -->
+        <section id="introduccion" class="mb-16 text-center">
+            <h2 class="text-4xl font-bold text-gray-900 mb-6 title-underline">Las Raíces de la Sociedad Medieval</h2>
+            <p class="text-xl text-gray-700 max-w-3xl mx-auto">
+                El declive del Imperio Romano dio paso a la Edad Media (c. 500-1500). Durante estos siglos, emergió una nueva sociedad con raíces en tres tradiciones distintas:
+            </p>
+            <!-- Tarjetas de las tres raíces -->
+            <div class="grid md:grid-cols-3 gap-8 mt-10">
+                <div class="bg-white p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl font-semibold text-blue-700 mb-3">1. Herencia Clásica</h3>
+                    <p class="text-gray-600">El legado de Roma en cuanto a leyes, lenguaje e infraestructura.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl font-semibold text-blue-700 mb-3">2. Creencias de la Iglesia</h3>
+                    <p class="text-gray-600">La Iglesia Católica Romana como fuerza unificadora y de estabilidad.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl font-semibold text-blue-700 mb-3">3. Costumbres Germánicas</h3>
+                    <p class="text-gray-600">Las tradiciones de lealtad personal y gobierno de las tribus invasoras.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 2: Ocaso de la Civilización Romana -->
+        <section id="ocaso" class="mb-16 bg-white p-8 rounded-lg shadow-lg">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 title-underline">El Ocaso de la Civilización Romana</h2>
+            <p class="text-lg text-gray-700 mb-8">Las invasiones germánicas y la guerra constante alteraron drásticamente la economía, el gobierno y la cultura en Europa Occidental.</p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-red-700 mb-2">Interrupción del Comercio</h3>
+                    <p>Las invasiones colapsaron los negocios y el dinero escaseó.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-red-700 mb-2">Caída de las Ciudades</h3>
+                    <p>Fueron abandonadas como centros de administración y comercio.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-red-700 mb-2">Cambios de Población</h3>
+                    <p>La población se volvió mayoritariamente rural, huyendo al campo.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-red-700 mb-2">Declive del Aprendizaje</h3>
+                    <p>La alfabetización disminuyó drásticamente; pocos, excepto el clero, sabían leer.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-red-700 mb-2">Pérdida de un Idioma Común</h3>
+                    <p>El latín evolucionó hacia diferentes dialectos y lenguas romances.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: El Papel de la Iglesia y los Reinos Germánicos -->
+        <section id="iglesia" class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center title-underline">Iglesia y Reinos Germánicos</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Gobierno Germánico -->
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-4">Un Nuevo Concepto de Gobierno</h3>
+                    <p class="text-gray-700 mb-4">El concepto romano de gobierno público y ley escrita se desvaneció.</p>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li><span class="font-semibold">Sociedad Romana:</span> Lealtad al estado y a la ley escrita.</li>
+                        <li><span class="font-semibold">Sociedad Germánica:</span> Basada en lazos familiares y lealtad personal a un jefe.</li>
+                    </ul>
+                    <p class="text-gray-700 mt-4">Este énfasis en los lazos personales hizo imposible un gobierno ordenado para grandes territorios.</p>
+                </div>
+                
+                <!-- La Iglesia -->
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-4">El Poder de la Iglesia</h3>
+                    <p class="text-gray-700 mb-4">En medio del caos político, la Iglesia proporcionó orden y seguridad.</p>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li><span class="font-semibold">Clodoveo y los Francos:</span> Su conversión (496 d.C.) forjó una alianza estratégica entre los francos y la Iglesia.</li>
+                        <li><span class="font-semibold">Monasterios y Conventos:</span> Se convirtieron en las comunidades mejor educadas, preservando el conocimiento.</li>
+                        <li><span class="font-semibold">Papa Gregorio I (590 d.C.):</span> Amplió el poder del papado, convirtiéndolo en una potencia <span class="font-bold">secular</span> (mundana) involucrada en la política, ejércitos y gobierno.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 4: El Imperio de Carlomagno -->
+        <section id="carlomagno" class="mb-16 bg-white p-8 rounded-lg shadow-lg">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 title-underline">El Imperio de Carlomagno</h2>
+            <div class="flex flex-col md:flex-row md:space-x-8">
+                <div class="md:w-2/3">
+                    <p class="text-lg text-gray-700 mb-4">Carlomagno (Carlos el Grande) construyó un imperio más grande que cualquiera conocido desde la antigua Roma.</p>
+                    <ul class="list-disc list-inside space-y-3 text-gray-700">
+                        <li>Derrotó tribus germánicas, musulmanes y otros enemigos, expandiendo su reino.</li>
+                        <li>En el año 800, el Papa León III lo coronó <span class="font-semibold">emperador</span>, señalando la unión del poder germánico, la Iglesia y la herencia de Roma.</li>
+                        <li>Fomentó el aprendizaje abriendo una escuela en su palacio y ordenando a los monasterios que abrieran escuelas.</li>
+                        <li>Tras su muerte, el <span class="font-semibold">Tratado de Verdún (843)</span> dividió el imperio entre sus tres nietos, lo que llevó a la pérdida del poder central.</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/3 mt-6 md:mt-0">
+                    <img src="https://placehold.co/400x500/3b82f6/white?text=Carlomagno" alt="Retrato de Carlomagno" class="rounded-lg shadow-md object-cover w-full h-full"
+                         onerror="this.src='https://placehold.co/400x500/3b82f6/white?text=Imagen+de+Carlomagno'; this.alt='Imagen de Carlomagno'">
+                    <p class="text-center text-sm text-gray-500 mt-2">Coronación de Carlomagno, 800 d.C.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 5: Nuevas Invasiones y el Surgimiento del Feudalismo -->
+        <section id="feudalismo" class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center title-underline">Nuevas Invasiones y el Feudalismo</h2>
+            <p class="text-xl text-gray-700 text-center max-w-3xl mx-auto mb-10">
+                Entre 800 y 1000, nuevas oleadas de invasores destruyeron el Imperio Carolingio, causando desorden y sufrimiento generalizados.
+            </p>
+            <!-- Invasores -->
+            <div class="grid md:grid-cols-3 gap-8 mb-10">
+                <div class="bg-red-100 p-6 rounded-lg shadow-md border-l-4 border-red-500">
+                    <h3 class="text-2xl font-semibold text-red-800 mb-2">Vikingos (Norte)</h3>
+                    <p>Navegantes germánicos de Escandinavia que adoraban dioses guerreros y realizaban incursiones con aterradora velocidad.</p>
+                </div>
+                <div class="bg-yellow-100 p-6 rounded-lg shadow-md border-l-4 border-yellow-500">
+                    <h3 class="text-2xl font-semibold text-yellow-800 mb-2">Magiares (Este)</h3>
+                    <p>Un grupo de jinetes nómadas que aterrorizaron Alemania e Italia, tomando cautivos para venderlos como esclavos.</p>
+                </div>
+                <div class="bg-green-100 p-6 rounded-lg shadow-md border-l-4 border-green-500">
+                    <h3 class="text-2xl font-semibold text-green-800 mb-2">Musulmanes (Sur)</h3>
+                    <p>Expertos navegantes que atacaron desde el norte de África, saqueando asentamientos costeros.</p>
+                </div>
+            </div>
+            
+            <!-- Definición de Feudalismo -->
+            <div class="bg-white p-8 rounded-lg shadow-lg mt-12">
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">El Resultado: Feudalismo</h3>
+                <p class="text-lg text-gray-700 mb-4">Los reyes no podían defender sus tierras. La gente, viviendo en constante peligro, se volvió hacia gobernantes locales con ejércitos propios para seguridad.</p>
+                <p class="text-lg text-gray-700 mb-4">
+                    Esto llevó al <span class="font-bold">Feudalismo</span>: un sistema político y económico basado en la propiedad de la tierra y la lealtad personal.
+                </p>
+                <div class="bg-blue-50 p-6 rounded-lg border-l-4 border-blue-500 grid md:grid-cols-3 gap-4">
+                    <div>
+                        <h4 class="text-lg font-semibold text-blue-800">Señor (Lord)</h4>
+                        <p>Propietario de tierras.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-blue-800">Feudo (Fief)</h4>
+                        <p>Tierra concedida por un señor.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-blue-800">Vasallo (Vassal)</h4>
+                        <p>Persona que recibe un feudo a cambio de servicio militar y lealtad.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pirámide Feudal -->
+            <div class="bg-white p-8 rounded-lg shadow-lg mt-8">
+                <h3 class="text-2xl font-semibold text-gray-900 mb-6 text-center">La Pirámide Social Feudal</h3>
+                <p class="text-center text-gray-700 mb-6">El estatus determinaba el prestigio y el poder, y generalmente se heredaba.</p>
+                <div class="max-w-2xl mx-auto p-4">
+                    <img src="https://placehold.co/800x600/e0e7ff/3730a3?text=Diagrama+de+Pirámide+Feudal" alt="Diagrama de la pirámide feudal" class="w-full h-auto rounded-lg"
+                         onerror="this.src='https://placehold.co/800x600/e0e7ff/3730a3?text=Diagrama+de+Pirámide+Feudal'; this.alt='Diagrama de la pirámide feudal'">
+                    <div class="mt-6 text-gray-700 space-y-3">
+                        <p><span class="font-bold text-lg text-gray-900">1. Los que Luchaban:</span> Nobles y Caballeros (Knights), que defendían las tierras.</p>
+                        <p><span class="font-bold text-lg text-gray-900">2. Los que Rezaban:</span> Hombres y mujeres de la Iglesia (obispos, monjes, etc.).</p>
+                        <p><span class="font-bold text-lg text-gray-900">3. Los que Trabajaban:</span> Campesinos. La gran mayoría de la población. La mayoría eran <span class="font-semibold">Siervos (Serfs)</span>, personas que no podían abandonar la tierra donde nacieron.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 6: El Sistema Señorial -->
+        <section id="senorio" class="mb-16 bg-gray-50 p-8 rounded-lg shadow-inner">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center title-underline">El Sistema Señorial: El Lado Económico</h2>
+            <p class="text-xl text-gray-700 text-center max-w-3xl mx-auto mb-10">
+                El <span class="font-bold">Señorío (Manor)</span> era la propiedad del señor y el sistema económico básico de la Edad Media.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <!-- Imagen del Señorío -->
+                <div>
+                    <img src="https://placehold.co/600x400/d1fae5/065f46?text=Mapa+de+un+Señorío+Medieval" alt="Mapa de un señorío medieval" class="rounded-lg shadow-md w-full"
+                         onerror="this.src='https://placehold.co/600x400/d1fae5/065f46?text=Mapa+de+un+Señorío+Medieval'; this.alt='Mapa de un señorío medieval'">
+                    <p class="text-center text-sm text-gray-500 mt-2">Un señorío típico incluía la casa del señor, una iglesia, talleres y el pueblo.</p>
+                </div>
+
+                <!-- Características del Señorío -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-4">Un Mundo Autosuficiente</h3>
+                    <p class="text-gray-700 mb-4">El señorío era en gran medida una comunidad autosuficiente. Los siervos y campesinos producían casi todo lo necesario para la vida diaria.</p>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li>El señor proporcionaba vivienda, tierras de cultivo y protección.</li>
+                        <li>Los siervos cuidaban las tierras del señor, sus animales y mantenían la propiedad.</li>
+                        <li>Los campesinos rara vez viajaban a más de 25 millas de su hogar.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Dureza de la Vida -->
+            <div class="bg-red-50 p-8 rounded-lg shadow-md mt-12 border-t-4 border-red-500">
+                <h3 class="text-2xl font-semibold text-red-900 mb-4">La Dureza de la Vida Señorial</h3>
+                <p class="text-gray-700 mb-4">A cambio de protección, los campesinos pagaban un alto precio:</p>
+                <ul class="list-disc list-inside space-y-2 text-gray-700">
+                    <li>Pagaban impuestos por el uso del molino y por el matrimonio.</li>
+                    <li>Debían un <span class="font-semibold">Diezmo (Tithe)</span> a la iglesia: 10% de sus ingresos.</li>
+                    <li>Vivían en cabañas abarrotadas de una o dos habitaciones con suelo de tierra.</li>
+                    <li>La dieta era simple: pan, verduras, queso y sopa.</li>
+                    <li>La enfermedad y la malnutrición eran constantes. La esperanza media de vida era de unos <span class="font-bold">35 años</span>.</li>
+                </ul>
+                <p class="text-gray-700 mt-4">A pesar de las dificultades, los siervos aceptaban su suerte en la vida como parte de las enseñanzas de la Iglesia, creyendo que Dios determinaba el lugar de una persona en la sociedad.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-gray-800 text-gray-300 p-8 text-center">
+        <p>&copy; 2025 Estudio de la Historia Medieval. Contenido adaptado del material de origen.</p>
+    </footer>
+
+</body>
+</html>
